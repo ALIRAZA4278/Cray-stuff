@@ -5,7 +5,11 @@ import { createClient } from "@/lib/supabase/server";
 // confirmation links. Exchanges the code / verifies the token, which sets the
 // session cookies, then sends the user on to their destination.
 export async function GET(request) {
-  const { searchParams, origin } = new URL(request.url);
+  const { searchParams, origin: requestOrigin } = new URL(request.url);
+  // On Netlify, request.url carries the per-deploy host (<id>--site.netlify.app),
+  // not the site's domain where the session cookies were just set. Redirect to
+  // the configured site URL so the user lands signed in.
+  const origin = process.env.NEXT_PUBLIC_SITE_URL || requestOrigin;
   const code = searchParams.get("code");
   const tokenHash = searchParams.get("token_hash");
   const type = searchParams.get("type");
