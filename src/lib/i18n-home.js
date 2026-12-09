@@ -24,7 +24,7 @@ export const en = {
 
   // ── browse by category ──
   hmCatNewDrop: "New Drop", hmCatNewDropCta: "Shop new drop",
-  hmCatUnder100: "Under $100", hmCatUnder100Cta: "Shop under $100",
+  hmCatUnder100: "Under $50", hmCatUnder100Cta: "Shop under $50",
   hmCatArchive: "Designer", hmCatArchiveCta: "Shop designer",
 
   // ── choose your style ──
@@ -64,7 +64,7 @@ export const en = {
   hmValue1Desc: "Every piece is personally sourced and checked before it's listed — no dropshipping, no guesswork.",
   hmValue2Title: "Hand-picked & unique",
   hmValue2Desc: "Every piece is carefully hand-picked and inspected. Once it's gone, you may never get another chance to own it.",
-  hmValue3Title: "Poland-first, worldwide shipping",
+  hmValue3Title: "Worldwide shipping",
   hmValue3Desc: "Fast local delivery via InPost, Orlen Paczka, GLS and DPD — with shipping available globally too.",
 
   // ── statement marquee ──
@@ -113,7 +113,7 @@ export const pl = {
 
   // ── browse by category ──
   hmCatNewDrop: "Nowy drop", hmCatNewDropCta: "Kupuj nowy drop",
-  hmCatUnder100: "Poniżej $100", hmCatUnder100Cta: "Kupuj poniżej $100",
+  hmCatUnder100: "Poniżej $50", hmCatUnder100Cta: "Sprawdź rzeczy poniżej $50",
   hmCatArchive: "Designer", hmCatArchiveCta: "Kupuj designer",
 
   // ── choose your style ──
@@ -153,7 +153,7 @@ export const pl = {
   hmValue1Desc: "Każdą sztukę osobiście wyszukujemy i sprawdzamy przed wystawieniem — bez dropshippingu, bez zgadywania.",
   hmValue2Title: "Ręcznie wybrane i wyjątkowe",
   hmValue2Desc: "Każda sztuka jest starannie wybrana i sprawdzona. Gdy zniknie, drugiej szansy na jej zdobycie może nie być.",
-  hmValue3Title: "Najpierw Polska, wysyłka na cały świat",
+  hmValue3Title: "Wysyłka na cały świat",
   hmValue3Desc: "Szybka dostawa lokalna przez InPost, Orlen Paczka, GLS i DPD — z wysyłką dostępną również globalnie.",
 
   // ── statement marquee ──

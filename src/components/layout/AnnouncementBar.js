@@ -11,7 +11,6 @@ export default function AnnouncementBar() {
     t.annNewsletter,
     t.annNewDrop,
     t.annMakeOffer,
-    t.annFreeShipping,
   ];
   const [index, setIndex] = useState(0);
 

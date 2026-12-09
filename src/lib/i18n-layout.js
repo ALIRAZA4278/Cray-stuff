@@ -14,7 +14,6 @@ export const en = {
   annNewsletter: "10% off for newsletter subscribers",
   annNewDrop: "New drop available now",
   annMakeOffer: "Make an offer on every item",
-  annFreeShipping: "Free shipping on orders of 3 items or more",
 
   // ── footer ──
   footJoinClub: "Join the Cray Stuff club",
@@ -73,7 +72,6 @@ export const pl = {
   annNewsletter: "10% zniżki dla subskrybentów newslettera",
   annNewDrop: "Nowy drop już dostępny",
   annMakeOffer: "Złóż ofertę na każdy przedmiot",
-  annFreeShipping: "Darmowa wysyłka przy zamówieniu 3 lub więcej sztuk",
 
   // ── footer ──
   footJoinClub: "Dołącz do klubu Cray Stuff",

@@ -47,7 +47,6 @@ export default function FaqPage() {
     { q: t.pgFaqQ4, a: t.pgFaqA4 },
     { q: t.pgFaqQ5, a: t.pgFaqA5 },
     { q: t.pgFaqQ6, a: t.pgFaqA6 },
-    { q: t.pgFaqQ7, a: t.pgFaqA7 },
     { q: t.pgFaqQ8, a: t.pgFaqA8 },
     { q: t.pgFaqQ9, a: t.pgFaqA9 },
     { q: t.pgFaqQ10, a: t.pgFaqA10 },

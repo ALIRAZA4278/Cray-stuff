@@ -11,13 +11,13 @@ export default async function BrowseByCategory() {
 
   // Wiktor's own shots, one per tile. Swapping one is a single-line change — drop
   // the new Cloudinary URL in and nothing else moves.
-  // Order: Under $100 (left) · New Drop (center) · Designer (right) — New Drop in
+  // Order: Under $50 (left) · New Drop (center) · Designer (right) — New Drop in
   // the middle balances the two similar-looking side tiles.
   const tiles = [
     {
       label: t.hmCatUnder100,
       cta: t.hmCatUnder100Cta,
-      href: "/shop?price=0-50,50-100",
+      href: "/shop?price=0-50",
       image: "https://res.cloudinary.com/wnbvtyon/image/upload/cray-stuff/products/true-religion-jeans.jpg",
     },
     {

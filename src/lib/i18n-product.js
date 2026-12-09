@@ -80,7 +80,7 @@ export const en = {
   prAssureSecureNote: "BLIK · Card · Apple/Google Pay",
   prShipping: "Shipping",
   prShippingBody:
-    "Packed and shipped within 36 hours via InPost, Orlen Paczka, GLS or DPD. Free shipping on orders of 3 items or more. International options shown at checkout.",
+    "Packed and shipped within 36 hours via InPost, Orlen Paczka, GLS or DPD. International options shown at checkout.",
   prReturns: "Returns",
   prReturnsBody:
     "Every piece is one-of-one and described in detail. If it arrives not as described, message us within 48 hours of delivery and we'll make it right.",
@@ -232,7 +232,7 @@ export const pl = {
   prAssureSecureNote: "BLIK · Karta · Apple/Google Pay",
   prShipping: "Wysyłka",
   prShippingBody:
-    "Pakujemy i wysyłamy w ciągu 36 godzin przez InPost, Orlen Paczka, GLS lub DPD. Darmowa wysyłka przy zamówieniu 3 lub więcej sztuk. Opcje międzynarodowe widoczne przy kasie.",
+    "Pakujemy i wysyłamy w ciągu 36 godzin przez InPost, Orlen Paczka, GLS lub DPD. Opcje międzynarodowe widoczne przy kasie.",
   prReturns: "Zwroty",
   prReturnsBody:
     "Każda sztuka jest jedyna w swoim rodzaju i szczegółowo opisana. Jeśli dotrze niezgodna z opisem, napisz do nas w ciągu 48 godzin od dostawy, a wszystko naprawimy.",

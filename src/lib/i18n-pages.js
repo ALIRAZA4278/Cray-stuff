@@ -52,7 +52,7 @@ export const en = {
   pgFaqIntro: "Everything about buying one-of-one pieces from CRAY STUFF. Still stuck? We're one message away.",
   pgFaqQ1: "What kind of pieces do you sell?",
   pgFaqA1:
-    "Handpicked vintage, Y2K, skatewear, Japanese archive and selected high-end pieces — for people who appreciate individuality and clothing with character. Every item is one-of-one: no restocks, no duplicates.",
+    "Handpicked vintage, Y2K, skatewear and selected high-end pieces — for people who appreciate individuality and clothing with character. Every piece is here because it has its own story and something special about it.",
   pgFaqQ2: "How do you describe condition and flaws?",
   pgFaqA2:
     "We don't use rating scores like 8/10. A piece is simply marked New With Tags or Used. Every listing includes exact measurements, a condition description, and if there are any flaws you'll see them clearly in the photos and read about them in the description. All products are washed and prepared to wear before shipping.",
@@ -65,12 +65,9 @@ export const en = {
   pgFaqQ5: "Which payment methods do you accept?",
   pgFaqA5:
     "BLIK, debit and credit cards, Apple Pay and Google Pay — all handled securely. BLIK is fully supported for our Polish customers.",
-  pgFaqQ6: "Which carriers do you ship with?",
+  pgFaqQ6: "How does shipping work?",
   pgFaqA6:
-    "InPost, DPD, DHL, GLS, UPS and Orlen Paczka. Orders are packed and shipped within 36 hours. The available options and cost are shown at checkout based on your address.",
-  pgFaqQ7: "Is shipping free?",
-  pgFaqA7:
-    "Shipping is free on any order of 3 items or more. On smaller orders a flat shipping rate applies and is shown at checkout before you pay.",
+    "InPost, DPD, DHL, GLS, UPS and Orlen Paczka. Orders are packed and shipped within 36 hours. The available options and cost are shown at checkout based on your address. If the Buyer does not collect the parcel and it is returned to the Seller, the Buyer is required to cover the shipping costs and any customs fees related to sending, returning or clearing it through customs.",
   pgFaqQ8: "What is your return policy?",
   pgFaqA8:
     "You have 14 days to return a product in line with EU regulations. Customers cover the cost of standard returns. If an item isn't as described, or the mistake was on our side, we cover the return cost.",
@@ -79,7 +76,7 @@ export const en = {
     "Yes — 100% authenticity guarantee. Every product is checked by hand before it's listed. If authenticity concerns are ever confirmed, you get a full refund.",
   pgFaqQ10: "How often do you drop new pieces?",
   pgFaqA10:
-    "New products are added frequently, with major drops usually every 1–2 weeks. Each drop typically has between 10 and 30 pieces. Join the newsletter for early access and a 10% code on your first order.",
+    "We announce every new drop to our community on our social media and in the newsletter. Don't let anything slip past you — follow us on social media and sign up for the newsletter to always stay up to date!",
   pgFaqStillTitle: "Still have a question?",
   pgFaqStillDesc: "We reply to every message, usually within a day.",
   pgFaqContact: "Contact us",
@@ -264,7 +261,7 @@ export const pl = {
     "Wszystko o kupowaniu jedynych w swoim rodzaju rzeczy z CRAY STUFF. Nadal masz wątpliwości? Jesteśmy o jedną wiadomość stąd.",
   pgFaqQ1: "Jakie rzeczy sprzedajecie?",
   pgFaqA1:
-    "Ręcznie wybrane rzeczy vintage, Y2K, skate, japońskie archiwum i wybrane sztuki z górnej półki — dla ludzi, którzy cenią indywidualność i ubrania z charakterem. Każdy przedmiot jest jedyny w swoim rodzaju: bez wznowień, bez duplikatów.",
+    "Ręcznie wybrane rzeczy vintage, Y2K, skate i wybrane sztuki z górnej półki — dla ludzi, którzy cenią indywidualność i ubrania z charakterem. Każda rzecz trafiła tutaj, ponieważ ma swoją historię i coś wyjątkowego w sobie.",
   pgFaqQ2: "Jak opisujecie stan i wady?",
   pgFaqA2:
     "Nie używamy ocen w skali typu 8/10. Rzecz jest po prostu oznaczona jako Nowa z metką lub Używana. Każda oferta zawiera dokładne wymiary, opis stanu, a jeśli są jakieś wady, wyraźnie zobaczysz je na zdjęciach i przeczytasz o nich w opisie. Wszystkie produkty są prane i przygotowane do noszenia przed wysyłką.",
@@ -277,12 +274,9 @@ export const pl = {
   pgFaqQ5: "Jakie metody płatności akceptujecie?",
   pgFaqA5:
     "BLIK, karty debetowe i kredytowe, Apple Pay i Google Pay — wszystko obsługiwane bezpiecznie. BLIK jest w pełni wspierany dla naszych polskich klientów.",
-  pgFaqQ6: "Jakimi przewoźnikami wysyłacie?",
+  pgFaqQ6: "Jak wygląda wysyłka?",
   pgFaqA6:
-    "InPost, DPD, DHL, GLS, UPS i Orlen Paczka. Zamówienia są pakowane i wysyłane w ciągu 36 godzin. Dostępne opcje i koszt są pokazywane przy kasie na podstawie Twojego adresu.",
-  pgFaqQ7: "Czy wysyłka jest darmowa?",
-  pgFaqA7:
-    "Wysyłka jest darmowa przy zamówieniu 3 lub więcej sztuk. Przy mniejszych zamówieniach obowiązuje stała stawka wysyłki, pokazywana przy kasie, zanim zapłacisz.",
+    "InPost, DPD, DHL, GLS, UPS i Orlen Paczka. Zamówienia są pakowane i wysyłane w ciągu 36 godzin. Dostępne opcje i koszt są pokazywane przy kasie na podstawie Twojego adresu. W przypadku nieodebrania przesyłki przez Kupującego i jej zwrotu do Sprzedawcy, Kupujący zobowiązany jest do pokrycia kosztów przesyłki oraz ewentualnych opłat celnych związanych z jej nadaniem, zwrotem lub odprawą celną.",
   pgFaqQ8: "Jaka jest polityka zwrotów?",
   pgFaqA8:
     "Masz 14 dni na zwrot produktu zgodnie z przepisami UE. Koszt standardowych zwrotów pokrywa klient. Jeśli przedmiot jest niezgodny z opisem lub błąd był po naszej stronie, koszt zwrotu pokrywamy my.",
@@ -291,7 +285,7 @@ export const pl = {
     "Tak — 100% gwarancji autentyczności. Każdy produkt jest sprawdzany ręcznie, zanim trafi do sprzedaży. Jeśli wątpliwości co do autentyczności kiedykolwiek się potwierdzą, otrzymasz pełny zwrot pieniędzy.",
   pgFaqQ10: "Jak często wypuszczacie nowe rzeczy?",
   pgFaqA10:
-    "Nowe produkty dodajemy często, a większe dropy zwykle co 1–2 tygodnie. Każdy drop to zazwyczaj od 10 do 30 sztuk. Zapisz się do newslettera, aby uzyskać wcześniejszy dostęp i kod na 10% zniżki na pierwsze zamówienie.",
+    "O każdym nowym dropie informujemy naszą społeczność na naszych social mediach oraz w newsletterze. Nie pozwól, żeby coś Cię ominęło — zaobserwuj nas na mediach społecznościowych i zapisz się do newslettera, aby zawsze być na bieżąco!",
   pgFaqStillTitle: "Masz jeszcze pytanie?",
   pgFaqStillDesc: "Odpowiadamy na każdą wiadomość, zwykle w ciągu jednego dnia.",
   pgFaqContact: "Napisz do nas",

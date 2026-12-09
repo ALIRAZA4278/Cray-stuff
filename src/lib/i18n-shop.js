@@ -73,7 +73,7 @@ export const en = {
 
 export const pl = {
   // ── shop landing (/shop) ──
-  shCuratedOneOfOne: "Kurowane · Jedyny w swoim rodzaju",
+  shCuratedOneOfOne: "Wybrane · Jedyny w swoim rodzaju",
   shTheShop: "Sklep",
   shSearchLabel: "Szukaj",
   shPiece: "szt.", shPieces: "szt.",
@@ -81,7 +81,7 @@ export const pl = {
   shResults: "wyników",
 
   // ── style edit (/shop/[style]) ──
-  shCuratedEdit: "Kurowana edycja",
+  shCuratedEdit: "Wybrana edycja",
   shStyleCountTail: "— każda jedyna w swoim rodzaju",
 
   // ── sort options ──
