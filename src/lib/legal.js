@@ -3,7 +3,7 @@
 // review them (and ideally have them checked) and fill in the company details
 // marked [in brackets] before launch.
 
-const EMAIL = "hello@craystuff.com";
+const EMAIL = "craystuff.info@gmail.com";
 const UPDATED_EN = "Last updated: August 2026";
 const UPDATED_PL = "Ostatnia aktualizacja: sierpień 2026";
 
@@ -16,7 +16,7 @@ const en = {
       { h: "Who we are", body: `CRAY STUFF is a curated vintage & streetwear store based in Warsaw, Poland [company name / registration details]. For any privacy question, contact us at ${EMAIL}.` },
       { h: "What we collect", body: "When you place an order, sign up to the newsletter, make an offer or message us, we collect the details you provide — your name, email, delivery address and order information. We also store basic technical data needed to run the site." },
       { h: "How we use it", body: "We use your data only to process and ship your orders, reply to your messages and offers, and — if you opt in — send you newsletter and new-drop emails. We never sell your data." },
-      { h: "Who we share it with", body: "We use trusted providers to run the store: Supabase and Vercel (hosting and database), Cloudinary (image delivery), our payment provider for checkout, our email provider for confirmations and newsletters, and shipping carriers (InPost, Orlen Paczka, GLS, DPD) to deliver your order. They only receive what they need to provide their service." },
+      { h: "Who we share it with", body: "We use trusted providers to run the store: Supabase and Netlify (database and hosting), Cloudinary (image delivery), our payment provider for checkout, our email provider for confirmations and newsletters, and shipping carriers (InPost, Orlen Paczka, GLS, DPD) to deliver your order. They only receive what they need to provide their service." },
       { h: "Your rights", body: `Under EU GDPR you can request access to, correction of, or deletion of your personal data, and you can unsubscribe from marketing emails at any time. Just email ${EMAIL} and we'll take care of it.` },
       { h: "Cookies", body: "We use only the cookies needed to keep the site working (such as your language and cart). We don't use third-party advertising cookies." },
     ],
@@ -58,7 +58,7 @@ const pl = {
       { h: "Kim jesteśmy", body: `CRAY STUFF to sklep z wyselekcjonowanym vintage i streetwearem z siedzibą w Warszawie [dane firmy / rejestracyjne]. W sprawach prywatności pisz na ${EMAIL}.` },
       { h: "Jakie dane zbieramy", body: "Gdy składasz zamówienie, zapisujesz się do newslettera, składasz ofertę lub piszesz do nas, zbieramy podane przez Ciebie dane — imię, e-mail, adres dostawy i informacje o zamówieniu. Przechowujemy też podstawowe dane techniczne potrzebne do działania strony." },
       { h: "Jak je wykorzystujemy", body: "Używamy Twoich danych wyłącznie do realizacji i wysyłki zamówień, odpowiadania na wiadomości i oferty oraz — jeśli wyrazisz zgodę — do wysyłania newslettera i informacji o dropach. Nigdy nie sprzedajemy Twoich danych." },
-      { h: "Komu je udostępniamy", body: "Korzystamy z zaufanych dostawców: Supabase i Vercel (hosting i baza danych), Cloudinary (zdjęcia), dostawca płatności (kasa), dostawca poczty (potwierdzenia i newsletter) oraz przewoźnicy (InPost, Orlen Paczka, GLS, DPD). Otrzymują oni tylko to, co niezbędne." },
+      { h: "Komu je udostępniamy", body: "Korzystamy z zaufanych dostawców: Supabase i Netlify (baza danych i hosting), Cloudinary (zdjęcia), dostawca płatności (kasa), dostawca poczty (potwierdzenia i newsletter) oraz przewoźnicy (InPost, Orlen Paczka, GLS, DPD). Otrzymują oni tylko to, co niezbędne." },
       { h: "Twoje prawa", body: `Zgodnie z RODO możesz zażądać dostępu do swoich danych, ich poprawienia lub usunięcia, a także w każdej chwili wypisać się z maili marketingowych. Napisz na ${EMAIL}.` },
       { h: "Pliki cookie", body: "Używamy tylko plików cookie niezbędnych do działania strony (np. język i koszyk). Nie stosujemy reklamowych cookie stron trzecich." },
     ],

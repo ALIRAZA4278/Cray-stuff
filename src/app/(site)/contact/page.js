@@ -11,7 +11,7 @@ export default async function ContactPage() {
   const t = getDict((await cookies()).get("site-locale")?.value || "en");
 
   const details = [
-    { label: t.pgContactLabelEmail, value: "hello@craystuff.com" },
+    { label: t.pgContactLabelEmail, value: "craystuff.info@gmail.com" },
     { label: t.pgContactLabelResponse, value: t.pgContactValueResponse },
     { label: t.pgContactLabelBased, value: t.pgContactValueBased },
   ];
